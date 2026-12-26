@@ -2,994 +2,882 @@
 # Copyright (C) 2003, 2004 Free Software Foundation, Inc.
 # Vasif Ismailoglu MD <azerb_linux@hotmail.com>, 2000.
 # Mətin Əmirov <metin@karegen.com>, 2003, 2004.
+# Ramal Rahimov <jhonaluman@gmail.com>, 2026.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: gtk+.HEAD\n"
-"Report-Msgid-Bugs-To: http://bugzilla.gnome.org/enter_bug.cgi?product=gdk-"
-"pixbuf\n"
-"POT-Creation-Date: 2012-02-04 18:44-0500\n"
-"PO-Revision-Date: 2004-04-17 22:41+0300\n"
-"Last-Translator: Mətin Əmirov <metin@karegen.com>\n"
-"Language-Team: Azerbaijani <translation-team-az@lists.sourceforge.net>\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gdk-pixbuf/issues/new\n"
+"POT-Creation-Date: 2026-10-17 20:03+0000\n"
+"PO-Revision-Date: 2026-12-26 05:20+0300\n"
+"Last-Translator: Ramal Rahimov <jhonaluman@gmail.com>\n"
+"Language-Team: Azerbaijan Linux Community <https://azelinux.com>\n"
 "Language: az\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"net>\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: KBabel 1.0.2\n"
 
-#: gdk-pixbuf/gdk-pixbuf-animation.c:146 gdk-pixbuf/gdk-pixbuf-io.c:1083
-#: gdk-pixbuf/gdk-pixbuf-io.c:1349
+#: gdk-pixbuf/gdk-pixbuf-animation.c:190 gdk-pixbuf/gdk-pixbuf-io.c:1224 gdk-pixbuf/gdk-pixbuf-io.c:1497
 #, c-format
-msgid "Failed to open file '%s': %s"
-msgstr "'%s' faylı açıla bilmədi: %s"
+msgid "Failed to open file “%s”: %s"
+msgstr "“%s” faylını açmaq mümkün olmadı: %s"
 
-#: gdk-pixbuf/gdk-pixbuf-animation.c:159 gdk-pixbuf/gdk-pixbuf-io.c:1095
+#: gdk-pixbuf/gdk-pixbuf-animation.c:203 gdk-pixbuf/gdk-pixbuf-io.c:1085
 #, c-format
-msgid "Image file '%s' contains no data"
-msgstr "'%s' rəsm faylı heç bir mə'lumat daxil etmir"
+msgid "Image file “%s” contains no data"
+msgstr "“%s” şəkil faylında verilən yoxdur"
 
-#: gdk-pixbuf/gdk-pixbuf-animation.c:201 gdk-pixbuf/gdk-pixbuf-io.c:1131
-#: gdk-pixbuf/gdk-pixbuf-io.c:1401
+#: gdk-pixbuf/gdk-pixbuf-animation.c:241
 #, c-format
-msgid ""
-"Failed to load image '%s': reason not known, probably a corrupt image file"
-msgstr "'%s' rəsmi yüklənə bilmədi: səbəbi bilinmir, xəsərli fayl ola bilər"
+msgid "Failed to load animation “%s”: reason not known, probably a corrupt animation file"
+msgstr "“%s” animasiyasını yükləmək mümkün olmadı: səbəbi məlum deyil, yəqin ki, animasiya faylı zədələnib"
 
-#: gdk-pixbuf/gdk-pixbuf-animation.c:234
+#: gdk-pixbuf/gdk-pixbuf-animation.c:309 gdk-pixbuf/gdk-pixbuf-io.c:1260 gdk-pixbuf/gdk-pixbuf-io.c:1549
 #, c-format
-msgid ""
-"Failed to load animation '%s': reason not known, probably a corrupt "
-"animation file"
-msgstr ""
-"'%s' animasiyası yüklənə bilmədi: səbəbi bilinmir, xəsərli fayl ola bilər"
+msgid "Failed to load image “%s”: reason not known, probably a corrupt image file"
+msgstr "“%s” şəklini yükləmək mümkün olmadı: səbəbi məlum deyil, yəqin ki, şəkil faylı zədələnib"
 
-#: gdk-pixbuf/gdk-pixbuf-io.c:809
+#: gdk-pixbuf/gdk-pixbuf.c:248
+msgid "Number of Channels"
+msgstr "Kanalların sayı"
+
+#: gdk-pixbuf/gdk-pixbuf.c:249
+msgid "The number of samples per pixel"
+msgstr "Hər pikselə düşən nümunələrin sayı"
+
+#: gdk-pixbuf/gdk-pixbuf.c:264
+msgid "Colorspace"
+msgstr "Rəng fəzası"
+
+#: gdk-pixbuf/gdk-pixbuf.c:265
+msgid "The colorspace in which the samples are interpreted"
+msgstr "Nümunələrin şərh edildiyi rəng fəzası"
+
+#: gdk-pixbuf/gdk-pixbuf.c:277
+msgid "Has Alpha"
+msgstr "Alfa kanalı var"
+
+#: gdk-pixbuf/gdk-pixbuf.c:278
+msgid "Whether the pixbuf has an alpha channel"
+msgstr "Piksel buferinin alfa kanalının olub-olmaması"
+
+#: gdk-pixbuf/gdk-pixbuf.c:291
+msgid "Bits per Sample"
+msgstr "Nümunə başına bit"
+
+#: gdk-pixbuf/gdk-pixbuf.c:292
+msgid "The number of bits per sample"
+msgstr "Hər nümunəyə düşən bitlərin sayı"
+
+#: gdk-pixbuf/gdk-pixbuf.c:305
+msgid "Width"
+msgstr "En"
+
+#: gdk-pixbuf/gdk-pixbuf.c:306
+msgid "The number of columns of the pixbuf"
+msgstr "Piksel buferindəki sütunların sayı"
+
+#: gdk-pixbuf/gdk-pixbuf.c:319
+msgid "Height"
+msgstr "Hündürlük"
+
+#: gdk-pixbuf/gdk-pixbuf.c:320
+msgid "The number of rows of the pixbuf"
+msgstr "Piksel buferindəki sətirlərin sayı"
+
+#: gdk-pixbuf/gdk-pixbuf.c:337
+msgid "Rowstride"
+msgstr "Sətir addımı"
+
+#: gdk-pixbuf/gdk-pixbuf.c:338
+msgid "The number of bytes between the start of a row and the start of the next row"
+msgstr "Bir sətrin başlanğıcı ilə növbəti sətrin başlanğıcı arasındakı baytların sayı"
+
+#: gdk-pixbuf/gdk-pixbuf.c:351
+msgid "Pixels"
+msgstr "Piksellər"
+
+#: gdk-pixbuf/gdk-pixbuf.c:352
+msgid "A pointer to the pixel data of the pixbuf"
+msgstr "Piksel buferinin piksel verilənlərinə göstərici"
+
+#: gdk-pixbuf/gdk-pixbuf.c:366
+msgid "Pixel Bytes"
+msgstr "Piksel baytları"
+
+#: gdk-pixbuf/gdk-pixbuf.c:367
+msgid "Readonly pixel data"
+msgstr "Yalnız oxunan piksel verilənləri"
+
+#: gdk-pixbuf/gdk-pixbuf-io.c:901
 #, c-format
 msgid "Unable to load image-loading module: %s: %s"
-msgstr "Rəsm yükləmə modulu tapıla bilmədi: %s: %s"
+msgstr "Şəkil yükləmə modulunu yükləmək mümkün olmadı: %s: %s"
 
-#: gdk-pixbuf/gdk-pixbuf-io.c:824
-#, fuzzy, c-format
-msgid ""
-"Image-loading module %s does not export the proper interface; perhaps it's "
-"from a different gdk-pixbuf version?"
-msgstr ""
-"Rəsm yükləmə modulu %s düzgün ara üz idxal etmir; yoxsa bu, GTK "
-"buraxılışından fərqlidir?"
-
-#: gdk-pixbuf/gdk-pixbuf-io.c:833 gdk-pixbuf/gdk-pixbuf-io.c:884
+#: gdk-pixbuf/gdk-pixbuf-io.c:919
 #, c-format
-msgid "Image type '%s' is not supported"
-msgstr "'%s' rəsm növü dəstəklənmir"
+msgid "Image-loading module %s does not export the proper interface; perhaps it’s from a different gdk-pixbuf version?"
+msgstr "%s şəkil yükləmə modulu lazımi interfeysi ixrac etmir; bəlkə o, gdk-pixbuf-un başqa versiyasındandır?"
 
-#: gdk-pixbuf/gdk-pixbuf-io.c:964
+#: gdk-pixbuf/gdk-pixbuf-io.c:929 gdk-pixbuf/gdk-pixbuf-io.c:972
 #, c-format
-msgid "Couldn't recognize the image file format for file '%s'"
-msgstr "'%s' faylının rəsm formatı başa düşülə bilmir"
+msgid "Image type “%s” is not supported"
+msgstr "“%s” şəkil növü dəstəklənmir"
 
-#: gdk-pixbuf/gdk-pixbuf-io.c:972
+#: gdk-pixbuf/gdk-pixbuf-io.c:1057
+#, c-format
+msgid "Couldn’t recognize the image file format for file “%s”"
+msgstr "“%s” faylının şəkil formatını tanımaq mümkün olmadı"
+
+#: gdk-pixbuf/gdk-pixbuf-io.c:1065
 msgid "Unrecognized image file format"
-msgstr "Namə'lum rəsm növü"
+msgstr "Tanınmayan şəkil faylı formatı"
 
-#: gdk-pixbuf/gdk-pixbuf-io.c:1140
+#: gdk-pixbuf/gdk-pixbuf-io.c:1271
 #, c-format
-msgid "Failed to load image '%s': %s"
-msgstr "'%s' rəsmi yüklənə bilmədi: %s"
+msgid "Failed to load image “%s”: %s"
+msgstr "“%s” şəklini yükləmək mümkün olmadı: %s"
 
-#: gdk-pixbuf/gdk-pixbuf-io.c:2028 gdk-pixbuf/io-gdip-utils.c:888
+#: gdk-pixbuf/gdk-pixbuf-io.c:2346 gdk-pixbuf/io-gdip-utils.c:840
 #, c-format
 msgid "Error writing to image file: %s"
-msgstr "Rəsm faylına yazma xətası: %s"
+msgstr "Şəkil faylına yazma xətası: %s"
 
-#: gdk-pixbuf/gdk-pixbuf-io.c:2073 gdk-pixbuf/gdk-pixbuf-io.c:2203
+#: gdk-pixbuf/gdk-pixbuf-io.c:2388 gdk-pixbuf/gdk-pixbuf-io.c:2509
 #, c-format
 msgid "This build of gdk-pixbuf does not support saving the image format: %s"
-msgstr ""
-"gdk-pixbuf-un bu buraxılışı bu formatdakı rəsmləri qeyd etməni dəstəkləmir: "
-"%s"
+msgstr "gdk-pixbuf-un bu yığması şəkilləri bu formatda saxlamağı dəstəkləmir: %s"
 
-#: gdk-pixbuf/gdk-pixbuf-io.c:2107
+#: gdk-pixbuf/gdk-pixbuf-io.c:2419
 msgid "Insufficient memory to save image to callback"
-msgstr "Rəsmi callback-ə qeyd etmək üçün yaddaş çatışmır"
+msgstr "Şəkli geri çağırışa saxlamaq üçün yaddaş kifayət etmir"
 
-#: gdk-pixbuf/gdk-pixbuf-io.c:2120
+#: gdk-pixbuf/gdk-pixbuf-io.c:2432
 msgid "Failed to open temporary file"
-msgstr "Müvəqqəti fayl açıla bilmədi"
+msgstr "Müvəqqəti faylı açmaq mümkün olmadı"
 
-#: gdk-pixbuf/gdk-pixbuf-io.c:2146
+#: gdk-pixbuf/gdk-pixbuf-io.c:2455
 msgid "Failed to read from temporary file"
-msgstr "Müvəqqəti fayl oxuna bilmədi"
+msgstr "Müvəqqəti fayldan oxumaq mümkün olmadı"
 
-#: gdk-pixbuf/gdk-pixbuf-io.c:2399
+#: gdk-pixbuf/gdk-pixbuf-io.c:2677
 #, c-format
-msgid "Failed to open '%s' for writing: %s"
-msgstr "'%s' yazmaq üçün açıla bilmədi: %s"
+msgid "Failed to open “%s” for writing: %s"
+msgstr "“%s” faylını yazmaq üçün açmaq mümkün olmadı: %s"
 
-#: gdk-pixbuf/gdk-pixbuf-io.c:2425
+#: gdk-pixbuf/gdk-pixbuf-io.c:2703
 #, c-format
-msgid ""
-"Failed to close '%s' while writing image, all data may not have been saved: "
-"%s"
-msgstr ""
-"Rəsm yazılırkən '%s' bağlana bilinmədi, bütün mə'lumat qeyd edilməmiş ola "
-"bilər:%s"
+msgid "Failed to close “%s” while writing image, all data may not have been saved: %s"
+msgstr "Şəkil yazılarkən “%s” faylını bağlamaq mümkün olmadı, bütün verilənlər saxlanılmamış ola bilər: %s"
 
-#: gdk-pixbuf/gdk-pixbuf-io.c:2646 gdk-pixbuf/gdk-pixbuf-io.c:2698
+#: gdk-pixbuf/gdk-pixbuf-io.c:2937 gdk-pixbuf/gdk-pixbuf-io.c:2992
 msgid "Insufficient memory to save image into a buffer"
-msgstr "Rəsmi bufferə qeyd etmək üçün yaddaş çatışmır"
+msgstr "Şəkli buferə saxlamaq üçün yaddaş kifayət etmir"
 
-#: gdk-pixbuf/gdk-pixbuf-io.c:2744
-#, fuzzy
+#: gdk-pixbuf/gdk-pixbuf-io.c:3038
 msgid "Error writing to image stream"
-msgstr "Rəsm faylına yazma xətası: %s"
+msgstr "Şəkil axınına yazma xətası"
 
-#: gdk-pixbuf/gdk-pixbuf-loader.c:395
-#, fuzzy, c-format
-msgid ""
-"Internal error: Image loader module '%s' failed to complete an operation, "
-"but didn't give a reason for the failure"
-msgstr ""
-"Daxili xəta: Rəsm yükləmə modulu '%s' rəsmi yüklməyə başlaya bilmədi, amma "
-"iflası üçün də səbəb göstərmədi"
-
-#: gdk-pixbuf/gdk-pixbuf-loader.c:437
+#: gdk-pixbuf/gdk-pixbuf-loader.c:426
 #, c-format
-msgid "Incremental loading of image type '%s' is not supported"
-msgstr "'%s' rəsm növünün inkremental yüklənməsi dəstəklənmir"
+msgid "Internal error: Image loader module “%s” failed to complete an operation, but didn’t give a reason for the failure"
+msgstr "Daxili xəta: “%s” şəkil yükləmə modulu əməliyyatı tamamlaya bilmədi, ancaq səbəbini bildirmədi"
 
-#: gdk-pixbuf/gdk-pixdata.c:160
+#: gdk-pixbuf/gdk-pixbuf-loader.c:468
+#, c-format
+msgid "Incremental loading of image type “%s” is not supported"
+msgstr "“%s” şəkil növünün hissə-hissə yüklənməsi dəstəklənmir"
+
+#: gdk-pixbuf/gdk-pixbuf-simple-anim.c:166
+msgid "Loop"
+msgstr "Dövr"
+
+#: gdk-pixbuf/gdk-pixbuf-simple-anim.c:167
+msgid "Whether the animation should loop when it reaches the end"
+msgstr "Animasiyanın sona çatdıqda yenidən başlayıb-başlamaması"
+
+#: gdk-pixbuf/gdk-pixdata.c:178
 msgid "Image header corrupt"
-msgstr "Rəsm başlığı xəsarəti"
+msgstr "Şəkil başlığı zədələnib"
 
-#: gdk-pixbuf/gdk-pixdata.c:165
+#: gdk-pixbuf/gdk-pixdata.c:183
 msgid "Image format unknown"
-msgstr "Rəsm formatı bilinmir"
+msgstr "Şəkil formatı naməlumdur"
 
-#: gdk-pixbuf/gdk-pixdata.c:170 gdk-pixbuf/gdk-pixdata.c:502
+#: gdk-pixbuf/gdk-pixdata.c:188 gdk-pixbuf/gdk-pixdata.c:491 gdk-pixbuf/gdk-pixdata.c:501 gdk-pixbuf/gdk-pixdata.c:597
 msgid "Image pixel data corrupt"
-msgstr "Rəsm piksel veriləni xəsəri"
+msgstr "Şəklin piksel verilənləri zədələnib"
 
-#: gdk-pixbuf/gdk-pixdata.c:446
+#: gdk-pixbuf/gdk-pixdata.c:513
 #, c-format
 msgid "failed to allocate image buffer of %u byte"
 msgid_plural "failed to allocate image buffer of %u bytes"
-msgstr[0] "%u bayt üçün rəsm bufferi ayırıla bilmədi"
-msgstr[1] "%u bayt üçün rəsm bufferi ayırıla bilmədi"
+msgstr[0] "%u baytlıq şəkil buferi ayırmaq mümkün olmadı"
+msgstr[1] "%u baytlıq şəkil buferi ayırmaq mümkün olmadı"
 
-#: gdk-pixbuf/io-ani.c:244
+#: gdk-pixbuf/io-ani.c:239
 msgid "Unexpected icon chunk in animation"
-msgstr "Gözlənilməz timsal animasiyada qopuqlar"
+msgstr "Animasiyada gözlənilməz nişan bloku"
 
-#: gdk-pixbuf/io-ani.c:337
-msgid "Unsupported animation type"
-msgstr "Dəstəklənməyən animasiya növü"
-
-#: gdk-pixbuf/io-ani.c:348 gdk-pixbuf/io-ani.c:406 gdk-pixbuf/io-ani.c:432
-#: gdk-pixbuf/io-ani.c:455 gdk-pixbuf/io-ani.c:482 gdk-pixbuf/io-ani.c:569
-msgid "Invalid header in animation"
-msgstr "Animasiyada hökmsüz başlıq"
-
-#: gdk-pixbuf/io-ani.c:358 gdk-pixbuf/io-ani.c:380 gdk-pixbuf/io-ani.c:464
-#: gdk-pixbuf/io-ani.c:491 gdk-pixbuf/io-ani.c:542 gdk-pixbuf/io-ani.c:614
-msgid "Not enough memory to load animation"
-msgstr "Animasiyanın yüklənməsi üçün lazımi miqdarda yaddaş yoxdur"
-
-#: gdk-pixbuf/io-ani.c:398 gdk-pixbuf/io-ani.c:424 gdk-pixbuf/io-ani.c:443
+#: gdk-pixbuf/io-ani.c:303 gdk-pixbuf/io-ani.c:404 gdk-pixbuf/io-ani.c:430 gdk-pixbuf/io-ani.c:449
 msgid "Malformed chunk in animation"
-msgstr "Animasiyada xarab parça"
+msgstr "Animasiyada yanlış formalı blok"
 
-#: gdk-pixbuf/io-ani.c:711
-msgid "The ANI image format"
-msgstr "ANI rəsm formatı"
+#: gdk-pixbuf/io-ani.c:311 gdk-pixbuf/io-ani.c:354 gdk-pixbuf/io-ani.c:412 gdk-pixbuf/io-ani.c:438 gdk-pixbuf/io-ani.c:461 gdk-pixbuf/io-ani.c:488 gdk-pixbuf/io-ani.c:575
+msgid "Invalid header in animation"
+msgstr "Animasiyada etibarsız başlıq"
 
-#: gdk-pixbuf/io-bmp.c:229 gdk-pixbuf/io-bmp.c:266 gdk-pixbuf/io-bmp.c:337
-#: gdk-pixbuf/io-bmp.c:369 gdk-pixbuf/io-bmp.c:392 gdk-pixbuf/io-bmp.c:495
+#: gdk-pixbuf/io-ani.c:364 gdk-pixbuf/io-ani.c:386 gdk-pixbuf/io-ani.c:470 gdk-pixbuf/io-ani.c:497 gdk-pixbuf/io-ani.c:548 gdk-pixbuf/io-ani.c:624
+msgid "Not enough memory to load animation"
+msgstr "Animasiyanı yükləmək üçün yaddaş kifayət etmir"
+
+#: gdk-pixbuf/io-ani.c:646
+msgid "ANI image was truncated or incomplete."
+msgstr "ANI şəkli kəsilib və ya natamamdır."
+
+#: gdk-pixbuf/io-ani.c:687
+msgctxt "image format"
+msgid "Windows animated cursor"
+msgstr "Animasiyalı Windows kursoru"
+
+#: gdk-pixbuf/io-bmp.c:234 gdk-pixbuf/io-bmp.c:275 gdk-pixbuf/io-bmp.c:385 gdk-pixbuf/io-bmp.c:412 gdk-pixbuf/io-bmp.c:437 gdk-pixbuf/io-bmp.c:472 gdk-pixbuf/io-bmp.c:494 gdk-pixbuf/io-bmp.c:572
 msgid "BMP image has bogus header data"
-msgstr "BMP rəsmi saxta başlıq mə'lumatına malikdir"
+msgstr "BMP şəklinin başlıq verilənləri yanlışdır"
 
-#: gdk-pixbuf/io-bmp.c:240 gdk-pixbuf/io-bmp.c:432
+#: gdk-pixbuf/io-bmp.c:245 gdk-pixbuf/io-bmp.c:507
 msgid "Not enough memory to load bitmap image"
-msgstr "Bitməp rəsm üçün lazımi yaddaş yoxdur"
+msgstr "Rastr şəklini yükləmək üçün yaddaş kifayət etmir"
 
-#: gdk-pixbuf/io-bmp.c:318
+#: gdk-pixbuf/io-bmp.c:339
 msgid "BMP image has unsupported header size"
-msgstr "BMP rəsmi dəstəklənməyən başlıq ölçülərinə malikdir"
+msgstr "BMP şəklinin başlıq ölçüsü dəstəklənmir"
 
-#: gdk-pixbuf/io-bmp.c:356
+#: gdk-pixbuf/io-bmp.c:348
+msgid "BMP image has unsupported depth"
+msgstr "BMP şəklinin rəng dərinliyi dəstəklənmir"
+
+#: gdk-pixbuf/io-bmp.c:367
+msgid "BMP image has oversize palette"
+msgstr "BMP şəklinin palitrası həddən artıq böyükdür"
+
+#: gdk-pixbuf/io-bmp.c:399
 msgid "Topdown BMP images cannot be compressed"
-msgstr ""
+msgstr "Yuxarıdan aşağıya yazılmış BMP şəkillərini sıxmaq olmaz"
 
-#: gdk-pixbuf/io-bmp.c:716 gdk-pixbuf/io-pnm.c:707
+#: gdk-pixbuf/io-bmp.c:424
+msgid "BMP image width too large"
+msgstr "BMP şəklinin eni çox böyükdür"
+
+#: gdk-pixbuf/io-bmp.c:814 gdk-pixbuf/io-png.c:587 gdk-pixbuf/io-pnm.c:722 gdk-pixbuf/io-pnm.c:879
 msgid "Premature end-of-file encountered"
-msgstr "Faylın erkən sonlanması görüldü"
+msgstr "Faylın sonu vaxtından əvvəl gəldi"
 
-#: gdk-pixbuf/io-bmp.c:1328
-#, fuzzy
-msgid "Couldn't allocate memory for saving BMP file"
-msgstr "JPEG faylını yükləmə üçün yaddaş ayrıla bilmir"
+#: gdk-pixbuf/io-bmp.c:1340
+msgid "Error while decoding colormap"
+msgstr "Rəng xəritəsinin kodu açılarkən xəta"
 
-#: gdk-pixbuf/io-bmp.c:1369
-#, fuzzy
-msgid "Couldn't write to BMP file"
-msgstr "Fayl adı dönüşdürülə bilmədi"
+#: gdk-pixbuf/io-bmp.c:1403 gdk-pixbuf/io-bmp.c:1415
+msgid "Image is too wide for BMP format."
+msgstr "Şəkil BMP formatı üçün çox enlidir."
 
-#: gdk-pixbuf/io-bmp.c:1422 gdk-pixbuf/io-gdip-bmp.c:82
-msgid "The BMP image format"
-msgstr "BMP rəsm formatı"
+#: gdk-pixbuf/io-bmp.c:1448
+msgid "Couldn’t allocate memory for saving BMP file"
+msgstr "BMP faylını saxlamaq üçün yaddaş ayırmaq mümkün olmadı"
 
-#: gdk-pixbuf/io-gdip-emf.c:59
-#, fuzzy
-msgid "The EMF image format"
-msgstr "BMP rəsm formatı"
+#: gdk-pixbuf/io-bmp.c:1489
+msgid "Couldn’t write to BMP file"
+msgstr "BMP faylına yazmaq mümkün olmadı"
 
-#: gdk-pixbuf/io-gdip-gif.c:80 gdk-pixbuf/io-gif.c:1699
-msgid "The GIF image format"
-msgstr "GIF rəsm formatı"
+#: gdk-pixbuf/io-bmp.c:1542 gdk-pixbuf/io-gdip-bmp.c:83
+msgctxt "image format"
+msgid "BMP"
+msgstr "BMP"
 
-#: gdk-pixbuf/io-gdip-ico.c:59 gdk-pixbuf/io-ico.c:1271
-msgid "The ICO image format"
-msgstr "ICO rəsm formatı"
+#: gdk-pixbuf/io-gdip-emf.c:61
+msgctxt "image format"
+msgid "EMF"
+msgstr "EMF"
 
-#: gdk-pixbuf/io-gdip-jpeg.c:53 gdk-pixbuf/io-jpeg.c:1139
+#: gdk-pixbuf/io-gdip-gif.c:81 gdk-pixbuf/io-gif.c:1039
+msgctxt "image format"
+msgid "GIF"
+msgstr "GIF"
+
+#: gdk-pixbuf/io-gdip-ico.c:60 gdk-pixbuf/io-ico.c:1418
+msgctxt "image format"
+msgid "Windows icon"
+msgstr "Windows nişanı"
+
+#: gdk-pixbuf/io-gdip-jpeg.c:54 gdk-pixbuf/io-jpeg.c:1423
 #, c-format
-msgid ""
-"JPEG quality must be a value between 0 and 100; value '%s' could not be "
-"parsed."
-msgstr ""
-"JPEG keyfiyyət qiyməti 0 ilə 100 arasında olmalıdır; '%s' qiyməti alına "
-"bilməz."
+msgid "JPEG quality must be a value between 0 and 100; value “%s” could not be parsed."
+msgstr "JPEG keyfiyyəti 0 ilə 100 arasında olmalıdır; “%s” dəyərini təhlil etmək mümkün olmadı."
 
-#: gdk-pixbuf/io-gdip-jpeg.c:68 gdk-pixbuf/io-jpeg.c:1154
+#: gdk-pixbuf/io-gdip-jpeg.c:69 gdk-pixbuf/io-jpeg.c:1439
 #, c-format
-msgid ""
-"JPEG quality must be a value between 0 and 100; value '%d' is not allowed."
-msgstr ""
-"JPEG keyfiyyət qiyməti 0 ilə 100 arasında olmalıdır; '%d' qiyməti qəbl "
-"edilməz."
+msgid "JPEG quality must be a value between 0 and 100; value “%d” is not allowed."
+msgstr "JPEG keyfiyyəti 0 ilə 100 arasında olmalıdır; “%d” dəyərinə icazə verilmir."
 
-#: gdk-pixbuf/io-gdip-jpeg.c:136 gdk-pixbuf/io-jpeg.c:1316
-msgid "The JPEG image format"
-msgstr "JPEG rəsm formatı"
+#: gdk-pixbuf/io-gdip-jpeg.c:147 gdk-pixbuf/io-jpeg.c:1724
+msgctxt "image format"
+msgid "JPEG"
+msgstr "JPEG"
 
-#: gdk-pixbuf/io-gdip-utils.c:154
-#, fuzzy, c-format
+#: gdk-pixbuf/io-gdip-tiff.c:83 gdk-pixbuf/io-tiff.c:1087
+msgctxt "image format"
+msgid "TIFF"
+msgstr "TIFF"
+
+#: gdk-pixbuf/io-gdip-utils.c:155
+#, c-format
 msgid "Could not allocate memory: %s"
-msgstr "Başlıq üçün yaddaş ayrıla bilmədi"
+msgstr "Yaddaş ayırmaq mümkün olmadı: %s"
 
-#: gdk-pixbuf/io-gdip-utils.c:179 gdk-pixbuf/io-gdip-utils.c:293
-#: gdk-pixbuf/io-gdip-utils.c:333
-#, fuzzy, c-format
+#: gdk-pixbuf/io-gdip-utils.c:180 gdk-pixbuf/io-gdip-utils.c:294 gdk-pixbuf/io-gdip-utils.c:334
+#, c-format
 msgid "Could not create stream: %s"
-msgstr "'%s' qovluğunu yaratma xətası: %s"
+msgstr "Axın yaratmaq mümkün olmadı: %s"
 
-#: gdk-pixbuf/io-gdip-utils.c:193
-#, fuzzy, c-format
+#: gdk-pixbuf/io-gdip-utils.c:194
+#, c-format
 msgid "Could not seek stream: %s"
-msgstr ""
-"%s seçilə bilmədi:\n"
-"%s"
+msgstr "Axında mövqe dəyişmək mümkün olmadı: %s"
 
-#: gdk-pixbuf/io-gdip-utils.c:205
-#, fuzzy, c-format
+#: gdk-pixbuf/io-gdip-utils.c:206
+#, c-format
 msgid "Could not read from stream: %s"
-msgstr "'%s' qovluğunu yaratma xətası: %s"
+msgstr "Axından oxumaq mümkün olmadı: %s"
 
-#: gdk-pixbuf/io-gdip-utils.c:617 gdk-pixbuf/io-gdip-utils.c:752
-#, fuzzy
-msgid "Couldn't load bitmap"
-msgstr "Fayl adı dönüşdürülə bilmədi"
+#: gdk-pixbuf/io-gdip-utils.c:620
+msgid "Couldn’t load bitmap"
+msgstr "Rastr şəklini yükləmək mümkün olmadı"
 
-#: gdk-pixbuf/io-gdip-utils.c:774
-#, fuzzy
-msgid "Couldn't load metafile"
-msgstr "Fayl adı dönüşdürülə bilmədi"
+#: gdk-pixbuf/io-gdip-utils.c:776
+msgid "Couldn’t load metafile"
+msgstr "Metafaylı yükləmək mümkün olmadı"
 
-#: gdk-pixbuf/io-gdip-utils.c:933
-#, fuzzy
+#: gdk-pixbuf/io-gdip-utils.c:881
 msgid "Unsupported image format for GDI+"
-msgstr "Dəstəklənməyən RAS rəsm dəyişikliyi"
+msgstr "GDI+ üçün dəstəklənməyən şəkil formatı"
 
-#: gdk-pixbuf/io-gdip-utils.c:940
-#, fuzzy
-msgid "Couldn't save"
-msgstr "Geri qalan qeyd edilə bilmədi"
+#: gdk-pixbuf/io-gdip-utils.c:888
+msgid "Couldn’t save"
+msgstr "Saxlamaq mümkün olmadı"
 
-#: gdk-pixbuf/io-gdip-wmf.c:58
-#, fuzzy
-msgid "The WMF image format"
-msgstr "WBMP rəsm formatı"
+#: gdk-pixbuf/io-gdip-wmf.c:60
+msgctxt "image format"
+msgid "WMF"
+msgstr "WMF"
 
-#: gdk-pixbuf/io-gif.c:221
+#: gdk-pixbuf/io-gif.c:160
 #, c-format
 msgid "Failure reading GIF: %s"
-msgstr "GIF oxunması bacarılmadı: %s"
+msgstr "GIF oxunarkən xəta: %s"
 
-#: gdk-pixbuf/io-gif.c:495 gdk-pixbuf/io-gif.c:1482 gdk-pixbuf/io-gif.c:1648
-msgid "GIF file was missing some data (perhaps it was truncated somehow?)"
-msgstr "GIF faylı datası əksikdir (dəyəsən parçalanıb?)"
-
-#: gdk-pixbuf/io-gif.c:504
-#, c-format
-msgid "Internal error in the GIF loader (%s)"
-msgstr "GIF yükləyicisində xəta (%s)"
-
-#: gdk-pixbuf/io-gif.c:578
-msgid "Stack overflow"
-msgstr "Kütlə daşqını"
-
-#: gdk-pixbuf/io-gif.c:638
-#, fuzzy
-msgid "GIF image loader cannot understand this image."
-msgstr "GIF rəsm yükləyicisi bu rəsmdən baş aça bilmədi."
-
-#: gdk-pixbuf/io-gif.c:667
-msgid "Bad code encountered"
-msgstr "Səhv kod görüldü"
-
-#: gdk-pixbuf/io-gif.c:677
-msgid "Circular table entry in GIF file"
-msgstr "GIF faylında dairəvi cədvəl girişi"
-
-#: gdk-pixbuf/io-gif.c:865 gdk-pixbuf/io-gif.c:1468 gdk-pixbuf/io-gif.c:1521
-#: gdk-pixbuf/io-gif.c:1636
+#: gdk-pixbuf/io-gif.c:383 gdk-pixbuf/io-gif.c:850 gdk-pixbuf/io-gif.c:903 gdk-pixbuf/io-gif.c:976
 msgid "Not enough memory to load GIF file"
-msgstr "GIF rəsm yüklənçməsi üçün lazımi yaddaş yoxdur"
+msgstr "GIF faylını yükləmək üçün yaddaş kifayət etmir"
 
-#: gdk-pixbuf/io-gif.c:959
-#, fuzzy
-msgid "Not enough memory to composite a frame in GIF file"
-msgstr "GIF rəsm yüklənçməsi üçün lazımi yaddaş yoxdur"
-
-#: gdk-pixbuf/io-gif.c:1131
+#: gdk-pixbuf/io-gif.c:509
 msgid "GIF image is corrupt (incorrect LZW compression)"
-msgstr "GIF rəsmi xəsərlidir (səliqəsiz LZW sıxışdırılması)"
+msgstr "GIF şəkli zədələnib (yanlış LZW sıxması)"
 
-#: gdk-pixbuf/io-gif.c:1181
+#: gdk-pixbuf/io-gif.c:545
 msgid "File does not appear to be a GIF file"
-msgstr "Fayl deyəsən GIF faylı deyil"
+msgstr "Fayl GIF faylı kimi görünmür"
 
-#: gdk-pixbuf/io-gif.c:1193
+#: gdk-pixbuf/io-gif.c:560
 #, c-format
 msgid "Version %s of the GIF file format is not supported"
-msgstr "GIF faylının %s buraxılışı hələ dəstəklənmir"
+msgstr "GIF fayl formatının %s versiyası dəstəklənmir"
 
-#: gdk-pixbuf/io-gif.c:1302
-msgid ""
-"GIF image has no global colormap, and a frame inside it has no local "
-"colormap."
-msgstr ""
-"GIF rəsminin qlobal rəng xəritəsi yoxdur və üstünə bir də içindəki "
-"çərçivənin də yerli rəng xəritəsi yoxdur."
+#: gdk-pixbuf/io-gif.c:589
+msgid "Resulting GIF image has zero size"
+msgstr "Alınan GIF şəklinin ölçüsü sıfırdır"
 
-#: gdk-pixbuf/io-gif.c:1543
+#: gdk-pixbuf/io-gif.c:659
+msgid "GIF image has no global colormap, and a frame inside it has no local colormap."
+msgstr "GIF şəklinin ümumi rəng xəritəsi yoxdur və içindəki kadrın da yerli rəng xəritəsi yoxdur."
+
+#: gdk-pixbuf/io-gif.c:863 gdk-pixbuf/io-gif.c:988
+msgid "GIF file was missing some data (perhaps it was truncated somehow?)"
+msgstr "GIF faylında bəzi verilənlər çatışmır (bəlkə, fayl kəsilib?)"
+
+#: gdk-pixbuf/io-gif.c:922
 msgid "GIF image was truncated or incomplete."
-msgstr "GIF rəsmi parçalanıb və natamamdır."
+msgstr "GIF şəkli kəsilib və ya natamamdır."
 
-#: gdk-pixbuf/io-icns.c:347
-#, fuzzy, c-format
+#: gdk-pixbuf/io-gif.c:929
+msgid "Not all frames of the GIF image were loaded."
+msgstr "GIF şəklinin bütün kadrları yüklənmədi."
+
+#: gdk-pixbuf/io-icns.c:363
+#, c-format
 msgid "Error reading ICNS image: %s"
-msgstr "PNG rəsm oxunmasında ağır xəta: %s"
+msgstr "ICNS şəklini oxuma xətası: %s"
 
-#: gdk-pixbuf/io-icns.c:364
-#, fuzzy
+#: gdk-pixbuf/io-icns.c:380 gdk-pixbuf/io-icns.c:461
 msgid "Could not decode ICNS file"
-msgstr ""
-"%s seçilə bilmədi:\n"
-"%s"
+msgstr "ICNS faylının kodunu açmaq mümkün olmadı"
 
-#: gdk-pixbuf/io-icns.c:397
-#, fuzzy
-msgid "The ICNS image format"
-msgstr "ICO rəsm formatı"
+#: gdk-pixbuf/io-icns.c:517
+msgctxt "image format"
+msgid "MacOS X icon"
+msgstr "MacOS X nişanı"
 
-#: gdk-pixbuf/io-ico.c:228 gdk-pixbuf/io-ico.c:242 gdk-pixbuf/io-ico.c:291
-#: gdk-pixbuf/io-ico.c:302 gdk-pixbuf/io-ico.c:395
-msgid "Invalid header in icon"
-msgstr "Timsalda hökmsüz başlıq"
+#: gdk-pixbuf/io-ico.c:238 gdk-pixbuf/io-ico.c:252 gdk-pixbuf/io-ico.c:342 gdk-pixbuf/io-ico.c:426 gdk-pixbuf/io-ico.c:451
+#, c-format
+msgid "Invalid header in icon (%s)"
+msgstr "Nişanda etibarsız başlıq (%s)"
 
-#: gdk-pixbuf/io-ico.c:257 gdk-pixbuf/io-ico.c:312 gdk-pixbuf/io-ico.c:405
-#: gdk-pixbuf/io-ico.c:458 gdk-pixbuf/io-ico.c:488
+#: gdk-pixbuf/io-ico.c:268 gdk-pixbuf/io-ico.c:355 gdk-pixbuf/io-ico.c:461 gdk-pixbuf/io-ico.c:504 gdk-pixbuf/io-ico.c:532
 msgid "Not enough memory to load icon"
-msgstr "Timsalın yüklənməsi üçün lazımi yaddaş yoxdur"
+msgstr "Nişanı yükləmək üçün yaddaş kifayət etmir"
 
-#: gdk-pixbuf/io-ico.c:338
+#: gdk-pixbuf/io-ico.c:386
+msgid "Invalid header in icon"
+msgstr "Nişanda etibarsız başlıq"
+
+#: gdk-pixbuf/io-ico.c:387
 msgid "Compressed icons are not supported"
-msgstr "Sıxıçdırılmış timsallar dəstəklənmir"
+msgstr "Sıxılmış nişanlar dəstəklənmir"
 
-#: gdk-pixbuf/io-ico.c:358
-msgid "Icon has zero width"
-msgstr "Timsalın eni sıfırdır"
-
-#: gdk-pixbuf/io-ico.c:368
-msgid "Icon has zero height"
-msgstr "Timsalın hündürlüyü sıfırdır"
-
-#: gdk-pixbuf/io-ico.c:443
+#: gdk-pixbuf/io-ico.c:489
 msgid "Unsupported icon type"
-msgstr "Dəstəklənməyən timsal növü"
+msgstr "Dəstəklənməyən nişan növü"
 
-#: gdk-pixbuf/io-ico.c:537
+#: gdk-pixbuf/io-ico.c:583
 msgid "Not enough memory to load ICO file"
-msgstr "ICO faylının yüklənçməsi üçün lazımi yaddaş yoxdur"
+msgstr "ICO faylını yükləmək üçün yaddaş kifayət etmir"
 
-#: gdk-pixbuf/io-ico.c:1002
+#: gdk-pixbuf/io-ico.c:629
+msgid "ICO image was truncated or incomplete."
+msgstr "ICO şəkli kəsilib və ya natamamdır."
+
+#: gdk-pixbuf/io-ico.c:1070
 msgid "Image too large to be saved as ICO"
-msgstr "Rəsm ICO olaraq qeyd etmək üçün çox böyükdür"
+msgstr "Şəkil ICO kimi saxlanılmaq üçün çox böyükdür"
 
-#: gdk-pixbuf/io-ico.c:1013
+#: gdk-pixbuf/io-ico.c:1081
 msgid "Cursor hotspot outside image"
-msgstr "Kursor sahəsi rəsm xaricində"
+msgstr "Kursorun aktiv nöqtəsi şəkildən kənardadır"
 
-#: gdk-pixbuf/io-ico.c:1036
+#: gdk-pixbuf/io-ico.c:1104
 #, c-format
 msgid "Unsupported depth for ICO file: %d"
-msgstr "ICO faylı üçün dəstəklənməyən dərinlik: %d"
+msgstr "ICO faylı üçün dəstəklənməyən rəng dərinliyi: %d"
 
-#: gdk-pixbuf/io-jasper.c:74
-#, fuzzy
-msgid "Couldn't allocate memory for stream"
-msgstr "Başlıq üçün yaddaş ayrıla bilmədi"
-
-#: gdk-pixbuf/io-jasper.c:104
-#, fuzzy
-msgid "Couldn't decode image"
-msgstr "Fayl adı dönüşdürülə bilmədi"
-
-#: gdk-pixbuf/io-jasper.c:122
-#, fuzzy
-msgid "Transformed JPEG2000 has zero width or height"
-msgstr "Çevirilmiş PNG-nin eni ya da hündürlüyü sıfırdır."
-
-#: gdk-pixbuf/io-jasper.c:136
-#, fuzzy
-msgid "Image type currently not supported"
-msgstr "'%s' rəsm növü dəstəklənmir"
-
-#: gdk-pixbuf/io-jasper.c:148 gdk-pixbuf/io-jasper.c:156
-#, fuzzy
-msgid "Couldn't allocate memory for color profile"
-msgstr "JPEG faylını yükləmə üçün yaddaş ayrıla bilmir"
-
-#: gdk-pixbuf/io-jasper.c:182
-#, fuzzy
-msgid "Insufficient memory to open JPEG 2000 file"
-msgstr "TIFF faylını açmaq üçün yaddaş çatmır"
-
-#: gdk-pixbuf/io-jasper.c:261
-#, fuzzy
-msgid "Couldn't allocate memory to buffer image data"
-msgstr "Sətri mə'lumat üçün yaddaş ayrıla bilmədi"
-
-#: gdk-pixbuf/io-jasper.c:305
-#, fuzzy
-msgid "The JPEG 2000 image format"
-msgstr "JPEG rəsm formatı"
-
-#: gdk-pixbuf/io-jpeg.c:116
+#: gdk-pixbuf/io-jpeg.c:131
 #, c-format
 msgid "Error interpreting JPEG image file (%s)"
-msgstr "JPEG rəsm faylı interperensiya xətası (%s)"
+msgstr "JPEG şəkil faylı şərh edilərkən xəta (%s)"
 
-#: gdk-pixbuf/io-jpeg.c:527
-msgid ""
-"Insufficient memory to load image, try exiting some applications to free "
-"memory"
-msgstr ""
-"Rəsm yükləmə üçün yaddaş çatmır, bə'zi proqramlardan yaddaş açmaq üçün "
-"çıxmağa çalışın"
+#: gdk-pixbuf/io-jpeg.c:642 gdk-pixbuf/io-jpeg.c:1167
+#, c-format
+msgid "Unsupported number of color components (%d)"
+msgstr "Dəstəklənməyən rəng komponenti sayı (%d)"
 
-#: gdk-pixbuf/io-jpeg.c:568 gdk-pixbuf/io-jpeg.c:781
+#: gdk-pixbuf/io-jpeg.c:661
+msgid "Insufficient memory to load image, try exiting some applications to free memory"
+msgstr "Şəkli yükləmək üçün yaddaş kifayət etmir, yaddaşı boşaltmaq üçün bəzi tətbiqlərdən çıxın"
+
+#: gdk-pixbuf/io-jpeg.c:734 gdk-pixbuf/io-jpeg.c:984
 #, c-format
 msgid "Unsupported JPEG color space (%s)"
-msgstr "Dəstəklənməyən JPEG rəng sahəsi (%s)"
+msgstr "Dəstəklənməyən JPEG rəng fəzası (%s)"
 
-#: gdk-pixbuf/io-jpeg.c:680 gdk-pixbuf/io-jpeg.c:950 gdk-pixbuf/io-jpeg.c:1183
-#: gdk-pixbuf/io-jpeg.c:1192
-msgid "Couldn't allocate memory for loading JPEG file"
-msgstr "JPEG faylını yükləmə üçün yaddaş ayrıla bilmir"
+#: gdk-pixbuf/io-jpeg.c:859 gdk-pixbuf/io-jpeg.c:1183 gdk-pixbuf/io-jpeg.c:1530 gdk-pixbuf/io-jpeg.c:1540
+msgid "Couldn’t allocate memory for loading JPEG file"
+msgstr "JPEG faylını yükləmək üçün yaddaş ayırmaq mümkün olmadı"
 
-#: gdk-pixbuf/io-jpeg.c:925
-#, fuzzy
+#: gdk-pixbuf/io-jpeg.c:1141
 msgid "Transformed JPEG has zero width or height."
-msgstr "Çevirilmiş PNG-nin eni ya da hündürlüyü sıfırdır."
+msgstr "Çevrilmiş JPEG şəklinin eni və ya hündürlüyü sıfırdır."
 
-#: gdk-pixbuf/io-pcx.c:186
-msgid "Couldn't allocate memory for header"
-msgstr "Başlıq üçün yaddaş ayrıla bilmədi"
-
-#: gdk-pixbuf/io-pcx.c:201 gdk-pixbuf/io-pcx.c:559
-msgid "Couldn't allocate memory for context buffer"
-msgstr "Məzmun bufferi üçün yaddaş ayrıla bilmədi"
-
-#: gdk-pixbuf/io-pcx.c:600
-msgid "Image has invalid width and/or height"
-msgstr "Rəsmin hündürlüyü və/ya da eni hökmsüzdür"
-
-#: gdk-pixbuf/io-pcx.c:612 gdk-pixbuf/io-pcx.c:673
-msgid "Image has unsupported bpp"
-msgstr "Rəsm dəstəklənməyən bpp-yə malikdir"
-
-#: gdk-pixbuf/io-pcx.c:617 gdk-pixbuf/io-pcx.c:625
+#: gdk-pixbuf/io-jpeg.c:1460
 #, c-format
-msgid "Image has unsupported number of %d-bit planes"
-msgstr "Rəsm dəstəklənməyən sayda %d-bit sahəyə malikdir"
+msgid "JPEG x-dpi must be a value between 1 and 65535; value “%s” is not allowed."
+msgstr "JPEG x-dpi dəyəri 1 ilə 65535 arasında olmalıdır; “%s” dəyərinə icazə verilmir."
 
-#: gdk-pixbuf/io-pcx.c:641
-msgid "Couldn't create new pixbuf"
-msgstr "Yeni piksbuf yaradıla bilmədi"
+#: gdk-pixbuf/io-jpeg.c:1481
+#, c-format
+msgid "JPEG y-dpi must be a value between 1 and 65535; value “%s” is not allowed."
+msgstr "JPEG y-dpi dəyəri 1 ilə 65535 arasında olmalıdır; “%s” dəyərinə icazə verilmir."
 
-#: gdk-pixbuf/io-pcx.c:649
-msgid "Couldn't allocate memory for line data"
-msgstr "Sətri mə'lumat üçün yaddaş ayrıla bilmədi"
+#: gdk-pixbuf/io-jpeg.c:1495
+#, c-format
+msgid "Color profile has invalid length “%u”."
+msgstr "Rəng profilinin uzunluğu etibarsızdır: “%u”."
 
-#: gdk-pixbuf/io-pcx.c:656
-#, fuzzy
-msgid "Couldn't allocate memory for PCX image"
-msgstr "Başlıq üçün yaddaş ayrıla bilmədi"
-
-#: gdk-pixbuf/io-pcx.c:703
-msgid "Didn't get all lines of PCX image"
-msgstr "PCX rəsminin bütün sətirləri alınmadı"
-
-#: gdk-pixbuf/io-pcx.c:710
-msgid "No palette found at end of PCX data"
-msgstr "PCX mə'lumatının sonunda palitra tapılmadı"
-
-#: gdk-pixbuf/io-pcx.c:755
-msgid "The PCX image format"
-msgstr "PCX rəsm formatı"
-
-#: gdk-pixbuf/io-pixdata.c:148
-#, fuzzy
-msgid "Transformed pixbuf has zero width or height."
-msgstr "Çevirilmiş PNG-nin eni ya da hündürlüyü sıfırdır."
-
-#: gdk-pixbuf/io-pixdata.c:186
-#, fuzzy
-msgid "The GdkPixdata format"
-msgstr "GIF rəsm formatı"
-
-#: gdk-pixbuf/io-png.c:54
+#: gdk-pixbuf/io-png.c:64
 msgid "Bits per channel of PNG image is invalid."
-msgstr "PNG rəsmindəki kanal hissəcikləri hökmlü deyil."
+msgstr "PNG şəklinin kanal başına bit sayı etibarsızdır."
 
-#: gdk-pixbuf/io-png.c:135 gdk-pixbuf/io-png.c:641
+#: gdk-pixbuf/io-png.c:145 gdk-pixbuf/io-png.c:730
 msgid "Transformed PNG has zero width or height."
-msgstr "Çevirilmiş PNG-nin eni ya da hündürlüyü sıfırdır."
+msgstr "Çevrilmiş PNG şəklinin eni və ya hündürlüyü sıfırdır."
 
-#: gdk-pixbuf/io-png.c:143
+#: gdk-pixbuf/io-png.c:153
 msgid "Bits per channel of transformed PNG is not 8."
-msgstr "Çevirilmiş PNG-nin kanal başına olan bit miqdarı 8 deyil."
+msgstr "Çevrilmiş PNG şəklinin kanal başına bit sayı 8 deyil."
 
-#: gdk-pixbuf/io-png.c:152
+#: gdk-pixbuf/io-png.c:162
 msgid "Transformed PNG not RGB or RGBA."
-msgstr "Çevirilmiş PNG RGB ya da RGBA deyil."
+msgstr "Çevrilmiş PNG şəkli RGB və ya RGBA deyil."
 
-#: gdk-pixbuf/io-png.c:161
+#: gdk-pixbuf/io-png.c:171
 msgid "Transformed PNG has unsupported number of channels, must be 3 or 4."
-msgstr ""
-"Çevirilmiş PNG-nin dəstəklənməyən sayıda kanal miqdarı var, ya 3 ya da 4 "
-"olmalıdır."
+msgstr "Çevrilmiş PNG şəklinin kanal sayı dəstəklənmir, 3 və ya 4 olmalıdır."
 
-#: gdk-pixbuf/io-png.c:182
+#: gdk-pixbuf/io-png.c:193
 #, c-format
 msgid "Fatal error in PNG image file: %s"
-msgstr "PNG rəsm faylında ağır xəta: '%s'"
+msgstr "PNG şəkil faylında ağır xəta: %s"
 
-#: gdk-pixbuf/io-png.c:315
+#: gdk-pixbuf/io-png.c:338
 msgid "Insufficient memory to load PNG file"
-msgstr "PNG faylını yükləmə üçün yaddaş ayrıla bilmir"
+msgstr "PNG faylını yükləmək üçün yaddaş kifayət etmir"
 
-#: gdk-pixbuf/io-png.c:656
+#: gdk-pixbuf/io-png.c:519 gdk-pixbuf/io-png.c:540
+msgid "Couldn’t allocate memory for loading PNG"
+msgstr "PNG yükləmək üçün yaddaş ayırmaq mümkün olmadı"
+
+#: gdk-pixbuf/io-png.c:743
 #, c-format
-msgid ""
-"Insufficient memory to store a %ld by %ld image; try exiting some "
-"applications to reduce memory usage"
-msgstr ""
-"\"%ld\"ni %ld rəsm olaraq yükləmək üçün yaddaş çatmır; bə'zi proqramlardan "
-"yaddaş açmaq üçün çıxmağa çalışın"
+msgid "Insufficient memory to store a %lu by %lu image; try exiting some applications to reduce memory usage"
+msgstr "%lu x %lu ölçülü şəkli saxlamaq üçün yaddaş kifayət etmir; yaddaş istifadəsini azaltmaq üçün bəzi tətbiqlərdən çıxın"
 
-#: gdk-pixbuf/io-png.c:719
+#: gdk-pixbuf/io-png.c:820
 msgid "Fatal error reading PNG image file"
-msgstr "PNG rəsm oxunmasında ağır xəta"
+msgstr "PNG şəkil faylı oxunarkən ağır xəta"
 
-#: gdk-pixbuf/io-png.c:768
+#: gdk-pixbuf/io-png.c:873
 #, c-format
 msgid "Fatal error reading PNG image file: %s"
-msgstr "PNG rəsm oxunmasında ağır xəta: %s"
+msgstr "PNG şəkil faylı oxunarkən ağır xəta: %s"
 
-#: gdk-pixbuf/io-png.c:862
-msgid ""
-"Keys for PNG text chunks must have at least 1 and at most 79 characters."
-msgstr ""
-"PNG mətn parçaları açarları ən az 1 ən çox 79 xarakterə malik olmalıdırlar."
-
-#: gdk-pixbuf/io-png.c:871
-msgid "Keys for PNG text chunks must be ASCII characters."
-msgstr "PNG mətn parçaları açarları ASCII xarakterləri olmalıdırlar."
-
-#: gdk-pixbuf/io-png.c:885 gdk-pixbuf/io-tiff.c:737
+#: gdk-pixbuf/io-png.c:972
 #, c-format
-msgid "Color profile has invalid length %d."
-msgstr ""
+msgid "Invalid key “%s”. Keys for PNG text chunks must have at least 1 and at most 79 characters."
+msgstr "“%s” açarı etibarsızdır. PNG mətn bloklarının açarları ən azı 1, ən çoxu 79 simvoldan ibarət olmalıdır."
 
-#: gdk-pixbuf/io-png.c:898
-#, fuzzy, c-format
-msgid ""
-"PNG compression level must be a value between 0 and 9; value '%s' could not "
-"be parsed."
-msgstr ""
-"JPEG keyfiyyət qiyməti 0 ilə 100 arasında olmalıdır; '%s' qiyməti alına "
-"bilməz."
+#: gdk-pixbuf/io-png.c:985
+#, c-format
+msgid "Invalid key “%s”. Keys for PNG text chunks must be ASCII characters."
+msgstr "“%s” açarı etibarsızdır. PNG mətn bloklarının açarları ASCII simvollarından ibarət olmalıdır."
 
-#: gdk-pixbuf/io-png.c:911
-#, fuzzy, c-format
-msgid ""
-"PNG compression level must be a value between 0 and 9; value '%d' is not "
-"allowed."
-msgstr ""
-"JPEG keyfiyyət qiyməti 0 ilə 100 arasında olmalıdır; '%d' qiyməti qəbl "
-"edilməz."
+#: gdk-pixbuf/io-png.c:1015
+#, c-format
+msgid "Value for PNG text chunk '%s' cannot be converted to ISO-8859-1 encoding."
+msgstr "PNG mətn bloku '%s' dəyərini ISO-8859-1 kodlaşdırmasına çevirmək olmur."
 
-#: gdk-pixbuf/io-png.c:959
-#, fuzzy, c-format
-msgid "Value for PNG text chunk %s cannot be converted to ISO-8859-1 encoding."
-msgstr ""
-"PNG %s mətn parçasının qiyməti ISO-8859-1 kodlamasına dönüşdürülə bilməz."
+#: gdk-pixbuf/io-png.c:1027
+#, c-format
+msgid "Color profile has invalid length %d"
+msgstr "Rəng profilinin uzunluğu etibarsızdır: %d"
 
-#: gdk-pixbuf/io-png.c:1122
-msgid "The PNG image format"
-msgstr "PNG rəsm formatı"
+#: gdk-pixbuf/io-png.c:1039
+#, c-format
+msgid "PNG compression level must be a value between 0 and 9; value “%s” is invalid"
+msgstr "PNG sıxma səviyyəsi 0 ilə 9 arasında olmalıdır; “%s” dəyəri etibarsızdır"
 
-#: gdk-pixbuf/io-pnm.c:248
-msgid "PNM loader expected to find an integer, but didn't"
-msgstr "PNM yükləyicisi inteqer tapmağı gözləyirdi, amma tapmadı"
+#: gdk-pixbuf/io-png.c:1053
+#, c-format
+msgid "PNG %s must be greater than zero; value “%s” is not allowed"
+msgstr "PNG %s sıfırdan böyük olmalıdır; “%s” dəyərinə icazə verilmir"
 
-#: gdk-pixbuf/io-pnm.c:280
+#: gdk-pixbuf/io-png.c:1283
+msgctxt "image format"
+msgid "PNG"
+msgstr "PNG"
+
+#: gdk-pixbuf/io-pnm.c:247
+msgid "PNM loader expected to find an integer, but didn’t"
+msgstr "PNM yükləyicisi tam ədəd gözləyirdi, ancaq tapmadı"
+
+#: gdk-pixbuf/io-pnm.c:279
 msgid "PNM file has an incorrect initial byte"
-msgstr "PNM faylı xəsərli başlanğıc baytına malikdir"
+msgstr "PNM faylının ilk baytı yanlışdır"
 
-#: gdk-pixbuf/io-pnm.c:310
+#: gdk-pixbuf/io-pnm.c:309
 msgid "PNM file is not in a recognized PNM subformat"
-msgstr "PNM faylı PNM alt formatında başa düşülmədi"
+msgstr "PNM faylı tanınan PNM alt formatında deyil"
 
-#: gdk-pixbuf/io-pnm.c:335
+#: gdk-pixbuf/io-pnm.c:334
+msgid "PNM file has an invalid width"
+msgstr "PNM faylının eni etibarsızdır"
+
+#: gdk-pixbuf/io-pnm.c:342
 msgid "PNM file has an image width of 0"
-msgstr "PNM faylının genişliyi 0 olaraq verilib"
+msgstr "PNM faylında şəklin eni 0-dır"
 
-#: gdk-pixbuf/io-pnm.c:356
+#: gdk-pixbuf/io-pnm.c:363
+msgid "PNM file has an invalid height"
+msgstr "PNM faylının hündürlüyü etibarsızdır"
+
+#: gdk-pixbuf/io-pnm.c:371
 msgid "PNM file has an image height of 0"
-msgstr "PNG faylının hündürlüyü  0 olara verilib"
+msgstr "PNM faylında şəklin hündürlüyü 0-dır"
 
-#: gdk-pixbuf/io-pnm.c:379
+#: gdk-pixbuf/io-pnm.c:394
 msgid "Maximum color value in PNM file is 0"
-msgstr "PNG faylının maksimal rəng qitməti 0 olaraq verilib"
+msgstr "PNM faylında maksimum rəng dəyəri 0-dır"
 
-#: gdk-pixbuf/io-pnm.c:387
+#: gdk-pixbuf/io-pnm.c:402
 msgid "Maximum color value in PNM file is too large"
-msgstr "PNM faylının maksimal rəng qiyməti çox böyükdür"
+msgstr "PNM faylında maksimum rəng dəyəri çox böyükdür"
 
-#: gdk-pixbuf/io-pnm.c:427 gdk-pixbuf/io-pnm.c:457 gdk-pixbuf/io-pnm.c:502
+#: gdk-pixbuf/io-pnm.c:442 gdk-pixbuf/io-pnm.c:472 gdk-pixbuf/io-pnm.c:517
 msgid "Raw PNM image type is invalid"
-msgstr "Sətir PNM rəsm növü hökmlü deyil"
+msgstr "Xam PNM şəkil növü etibarsızdır"
 
-#: gdk-pixbuf/io-pnm.c:652
+#: gdk-pixbuf/io-pnm.c:667
 msgid "PNM image loader does not support this PNM subformat"
-msgstr "PNM rəsm yükləyicisi PNM alt formatını dəstəkləmir"
+msgstr "PNM şəkil yükləyicisi bu PNM alt formatını dəstəkləmir"
 
-#: gdk-pixbuf/io-pnm.c:739 gdk-pixbuf/io-pnm.c:966
+#: gdk-pixbuf/io-pnm.c:754 gdk-pixbuf/io-pnm.c:991
 msgid "Raw PNM formats require exactly one whitespace before sample data"
-msgstr ""
-"Xam PNM formatları nümunə datası arasında dəqiq bir boşluğa ehtiyac hiss "
-"edərlər"
+msgstr "Xam PNM formatlarında nümunə verilənlərindən əvvəl yalnız bir boşluq simvolu olmalıdır"
 
-#: gdk-pixbuf/io-pnm.c:766
-#, fuzzy
+#: gdk-pixbuf/io-pnm.c:781
 msgid "Cannot allocate memory for loading PNM image"
-msgstr "PNM faylını yükləmək üçün yaddaş ayrıla bilir"
+msgstr "PNM şəklini yükləmək üçün yaddaş ayırmaq olmur"
 
-#: gdk-pixbuf/io-pnm.c:816
+#: gdk-pixbuf/io-pnm.c:835
 msgid "Insufficient memory to load PNM context struct"
-msgstr "PNM məzmunu quruluşunu yükləmək üçün yaddaş çatmır"
+msgstr "PNM kontekst strukturunu yükləmək üçün yaddaş kifayət etmir"
 
-#: gdk-pixbuf/io-pnm.c:867
+#: gdk-pixbuf/io-pnm.c:892
 msgid "Unexpected end of PNM image data"
-msgstr "PNM rəsm datasının gözlənilməz bitişi"
+msgstr "PNM şəkil verilənlərinin gözlənilməz sonu"
 
-#: gdk-pixbuf/io-pnm.c:995
+#: gdk-pixbuf/io-pnm.c:1020
 msgid "Insufficient memory to load PNM file"
-msgstr "PNM faylını yükləmək üçün yaddaş çatmır"
+msgstr "PNM faylını yükləmək üçün yaddaş kifayət etmir"
 
-#: gdk-pixbuf/io-pnm.c:1079
-msgid "The PNM/PBM/PGM/PPM image format family"
-msgstr "PNM/PBM/PGM/PPM rəsm formatı ailəsi"
+#: gdk-pixbuf/io-pnm.c:1103
+msgctxt "image format"
+msgid "PNM/PBM/PGM/PPM"
+msgstr "PNM/PBM/PGM/PPM"
 
-#: gdk-pixbuf/io-qtif.c:128
+#: gdk-pixbuf/io-qtif.c:126
 msgid "Input file descriptor is NULL."
-msgstr ""
+msgstr "Giriş faylının deskriptoru NULL-dur."
 
-#: gdk-pixbuf/io-qtif.c:143
-#, fuzzy
+#: gdk-pixbuf/io-qtif.c:141
 msgid "Failed to read QTIF header"
-msgstr "TIFF rəsmi açılması bacarılmadı"
+msgstr "QTIF başlığını oxumaq mümkün olmadı"
 
-#: gdk-pixbuf/io-qtif.c:152 gdk-pixbuf/io-qtif.c:189 gdk-pixbuf/io-qtif.c:460
+#: gdk-pixbuf/io-qtif.c:150 gdk-pixbuf/io-qtif.c:187 gdk-pixbuf/io-qtif.c:449
 #, c-format
 msgid "QTIF atom size too large (%d byte)"
 msgid_plural "QTIF atom size too large (%d bytes)"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "QTIF atomunun ölçüsü çox böyükdür (%d bayt)"
+msgstr[1] "QTIF atomunun ölçüsü çox böyükdür (%d bayt)"
 
-#: gdk-pixbuf/io-qtif.c:175
-#, fuzzy, c-format
+#: gdk-pixbuf/io-qtif.c:173
+#, c-format
 msgid "Failed to allocate %d byte for file read buffer"
 msgid_plural "Failed to allocate %d bytes for file read buffer"
-msgstr[0] "%u bayt üçün rəsm bufferi ayırıla bilmədi"
-msgstr[1] "%u bayt üçün rəsm bufferi ayırıla bilmədi"
+msgstr[0] "Fayl oxuma buferi üçün %d bayt ayırmaq mümkün olmadı"
+msgstr[1] "Fayl oxuma buferi üçün %d bayt ayırmaq mümkün olmadı"
 
-#: gdk-pixbuf/io-qtif.c:206
-#, fuzzy, c-format
+#: gdk-pixbuf/io-qtif.c:201
+#, c-format
 msgid "File error when reading QTIF atom: %s"
-msgstr "GIF oxunması bacarılmadı: %s"
+msgstr "QTIF atomu oxunarkən fayl xətası: %s"
 
-#: gdk-pixbuf/io-qtif.c:243
+#: gdk-pixbuf/io-qtif.c:238
 #, c-format
 msgid "Failed to skip the next %d byte with seek()."
 msgid_plural "Failed to skip the next %d bytes with seek()."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "seek() ilə növbəti %d baytı ötürmək mümkün olmadı."
+msgstr[1] "seek() ilə növbəti %d baytı ötürmək mümkün olmadı."
 
-#: gdk-pixbuf/io-qtif.c:270
-#, fuzzy
+#: gdk-pixbuf/io-qtif.c:269
 msgid "Failed to allocate QTIF context structure."
-msgstr "TGA məzmun quruluşu üçün yaddaş ayrıla bilir"
+msgstr "QTIF kontekst strukturu üçün yaddaş ayırmaq mümkün olmadı."
 
-#: gdk-pixbuf/io-qtif.c:330
-#, fuzzy
+#: gdk-pixbuf/io-qtif.c:329
 msgid "Failed to create GdkPixbufLoader object."
-msgstr "Müvəqqəti fayl oxuna bilmədi"
+msgstr "GdkPixbufLoader obyektini yaratmaq mümkün olmadı."
 
-#: gdk-pixbuf/io-qtif.c:434
-#, fuzzy
+#: gdk-pixbuf/io-qtif.c:424
 msgid "Failed to find an image data atom."
-msgstr "TIFF rəsmi açılması bacarılmadı"
+msgstr "Şəkil verilənləri atomunu tapmaq mümkün olmadı."
 
-#: gdk-pixbuf/io-qtif.c:619
-#, fuzzy
-msgid "The QTIF image format"
-msgstr "TIFF rəsm formatı"
-
-#: gdk-pixbuf/io-ras.c:125
-msgid "RAS image has bogus header data"
-msgstr "RAS rəsmi səhv başlıq mə'lumatına malikdir"
-
-#: gdk-pixbuf/io-ras.c:147
-msgid "RAS image has unknown type"
-msgstr "RAS rəsmi namə'lum növə malikdir"
-
-#: gdk-pixbuf/io-ras.c:155
-msgid "unsupported RAS image variation"
-msgstr "Dəstəklənməyən RAS rəsm dəyişikliyi"
-
-#: gdk-pixbuf/io-ras.c:170 gdk-pixbuf/io-ras.c:199
-msgid "Not enough memory to load RAS image"
-msgstr "RAS rəsmini yükləmək üçün yaddaş çatmır"
-
-#: gdk-pixbuf/io-ras.c:544
-msgid "The Sun raster image format"
-msgstr "Sun raster rəsm formatı"
-
-#: gdk-pixbuf/io-tga.c:153
-#, fuzzy
-msgid "Cannot allocate memory for IOBuffer struct"
-msgstr "IOBuffer struct üçün yaddaş ayrıla bilmir"
-
-#: gdk-pixbuf/io-tga.c:172
-#, fuzzy
-msgid "Cannot allocate memory for IOBuffer data"
-msgstr "IOBuffer data üçün yaddaş ayrıla bilmir"
-
-#: gdk-pixbuf/io-tga.c:183
-#, fuzzy
-msgid "Cannot realloc IOBuffer data"
-msgstr "IOBuffer data yenidən ayrıla bilmir"
-
-#: gdk-pixbuf/io-tga.c:213
-#, fuzzy
-msgid "Cannot allocate temporary IOBuffer data"
-msgstr "Müvəqqəti IOBuffer data ayrıla bilmir"
+#: gdk-pixbuf/io-qtif.c:599
+msgctxt "image format"
+msgid "QuickTime"
+msgstr "QuickTime"
 
 #: gdk-pixbuf/io-tga.c:346
-#, fuzzy
+msgid "Cannot allocate colormap"
+msgstr "Rəng xəritəsi üçün yaddaş ayırmaq olmur"
+
+#: gdk-pixbuf/io-tga.c:371
 msgid "Cannot allocate new pixbuf"
-msgstr "Yeni piksbuf ayrıla bilmir"
+msgstr "Yeni piksel buferi üçün yaddaş ayırmaq olmur"
 
-#: gdk-pixbuf/io-tga.c:685
-#, fuzzy
-msgid "Image is corrupted or truncated"
-msgstr "GIF rəsmi parçalanıb və natamamdır."
-
-#: gdk-pixbuf/io-tga.c:692
-#, fuzzy
-msgid "Cannot allocate colormap structure"
-msgstr "Rəng xəritəsi qurğusu ayrıla bilmir"
-
-#: gdk-pixbuf/io-tga.c:699
-#, fuzzy
-msgid "Cannot allocate colormap entries"
-msgstr "Rəng xəritəsi girişləri ayrıla bilmir"
-
-#: gdk-pixbuf/io-tga.c:721
+#: gdk-pixbuf/io-tga.c:519
 msgid "Unexpected bitdepth for colormap entries"
-msgstr "Rəng xəritəsi girişləri üçün gözlənilməyən bit dərinliyi"
+msgstr "Rəng xəritəsi girişləri üçün gözlənilməz bit dərinliyi"
 
-#: gdk-pixbuf/io-tga.c:739
-#, fuzzy
+#: gdk-pixbuf/io-tga.c:535
+msgid "Pseudocolor image does not contain a colormap"
+msgstr "Psevdorəngli şəkildə rəng xəritəsi yoxdur"
+
+#: gdk-pixbuf/io-tga.c:578
 msgid "Cannot allocate TGA header memory"
-msgstr "TGA başlıq yaddaşı ayrıla bilmir"
+msgstr "TGA başlığı üçün yaddaş ayırmaq olmur"
 
-#: gdk-pixbuf/io-tga.c:772
+#: gdk-pixbuf/io-tga.c:609
 msgid "TGA image has invalid dimensions"
-msgstr "TGA rəsmi hökmsüz ölçmələrə malikdir"
+msgstr "TGA şəklinin ölçüləri etibarsızdır"
 
-#: gdk-pixbuf/io-tga.c:778 gdk-pixbuf/io-tga.c:787 gdk-pixbuf/io-tga.c:797
-#: gdk-pixbuf/io-tga.c:807 gdk-pixbuf/io-tga.c:814
+#: gdk-pixbuf/io-tga.c:615 gdk-pixbuf/io-tga.c:622
 msgid "TGA image type not supported"
-msgstr "TGA rəsm növü dəstəklənmir"
+msgstr "TGA şəkil növü dəstəklənmir"
 
-#: gdk-pixbuf/io-tga.c:861
-#, fuzzy
+#: gdk-pixbuf/io-tga.c:650
 msgid "Cannot allocate memory for TGA context struct"
-msgstr "TGA məzmun quruluşu üçün yaddaş ayrıla bilir"
+msgstr "TGA kontekst strukturu üçün yaddaş ayırmaq olmur"
 
-#: gdk-pixbuf/io-tga.c:926
-msgid "Excess data in file"
-msgstr "Faylda artıq mə'lumat"
+#: gdk-pixbuf/io-tga.c:712
+msgid "TGA image was truncated or incomplete."
+msgstr "TGA şəkli kəsilib və ya natamamdır."
 
-#: gdk-pixbuf/io-tga.c:1007
-msgid "The Targa image format"
-msgstr "Targa rəsm növü"
+#: gdk-pixbuf/io-tga.c:764
+msgctxt "image format"
+msgid "Targa"
+msgstr "Targa"
 
-#: gdk-pixbuf/io-tiff.c:164
+#: gdk-pixbuf/io-tiff.c:117
 msgid "Could not get image width (bad TIFF file)"
-msgstr "Rəsm eni öyrənilə bilmir (xəsərli TIFF faylı)"
+msgstr "Şəklin enini almaq mümkün olmadı (yararsız TIFF faylı)"
 
-#: gdk-pixbuf/io-tiff.c:171
+#: gdk-pixbuf/io-tiff.c:125
 msgid "Could not get image height (bad TIFF file)"
-msgstr "Rəsm hündürlüyü öyrənilə bilmir (xəsərli TIFF faylı)"
+msgstr "Şəklin hündürlüyünü almaq mümkün olmadı (yararsız TIFF faylı)"
 
-#: gdk-pixbuf/io-tiff.c:179
+#: gdk-pixbuf/io-tiff.c:133
 msgid "Width or height of TIFF image is zero"
-msgstr "TIFF rəsmi hündürlüyü ya da eni sıfırdır"
+msgstr "TIFF şəklinin eni və ya hündürlüyü sıfırdır"
 
-#: gdk-pixbuf/io-tiff.c:188 gdk-pixbuf/io-tiff.c:197
+#: gdk-pixbuf/io-tiff.c:141 gdk-pixbuf/io-tiff.c:151
 msgid "Dimensions of TIFF image too large"
-msgstr "TIFF rəsminin böyüklüyü həddindən artıqdır"
+msgstr "TIFF şəklinin ölçüləri çox böyükdür"
 
-#: gdk-pixbuf/io-tiff.c:221 gdk-pixbuf/io-tiff.c:233 gdk-pixbuf/io-tiff.c:560
+#: gdk-pixbuf/io-tiff.c:177 gdk-pixbuf/io-tiff.c:189 gdk-pixbuf/io-tiff.c:585
 msgid "Insufficient memory to open TIFF file"
-msgstr "TIFF faylını açmaq üçün yaddaş çatmır"
+msgstr "TIFF faylını açmaq üçün yaddaş kifayət etmir"
 
-#: gdk-pixbuf/io-tiff.c:294
+#: gdk-pixbuf/io-tiff.c:287
 msgid "Failed to load RGB data from TIFF file"
-msgstr "TIFF rəsmində RGB veriləni alınması bacarılmadı"
+msgstr "TIFF faylından RGB verilənlərini yükləmək mümkün olmadı"
 
-#: gdk-pixbuf/io-tiff.c:350
+#: gdk-pixbuf/io-tiff.c:378
 msgid "Failed to open TIFF image"
-msgstr "TIFF rəsmi açılması bacarılmadı"
+msgstr "TIFF şəklini açmaq mümkün olmadı"
 
-#: gdk-pixbuf/io-tiff.c:362 gdk-pixbuf/io-tiff.c:777
-msgid "TIFFClose operation failed"
-msgstr "TIFFClose əməliyyatı iflas etdi"
-
-#: gdk-pixbuf/io-tiff.c:492 gdk-pixbuf/io-tiff.c:505
+#: gdk-pixbuf/io-tiff.c:516 gdk-pixbuf/io-tiff.c:528
 msgid "Failed to load TIFF image"
-msgstr "TIFF rəsmi yüklənməsi bacarılmadı"
+msgstr "TIFF şəklini yükləmək mümkün olmadı"
 
-#: gdk-pixbuf/io-tiff.c:691
-#, fuzzy
+#: gdk-pixbuf/io-tiff.c:760
 msgid "Failed to save TIFF image"
-msgstr "TIFF rəsmi açılması bacarılmadı"
+msgstr "TIFF şəklini saxlamaq mümkün olmadı"
 
-#: gdk-pixbuf/io-tiff.c:726
-msgid "TIFF compression doesn't refer to a valid codec."
-msgstr ""
+#: gdk-pixbuf/io-tiff.c:821
+msgid "TIFF compression doesn’t refer to a valid codec."
+msgstr "TIFF sıxması etibarlı kodekə istinad etmir."
 
-#: gdk-pixbuf/io-tiff.c:766
-#, fuzzy
+#: gdk-pixbuf/io-tiff.c:851
+#, c-format
+msgid "Color profile has invalid length %d."
+msgstr "Rəng profilinin uzunluğu etibarsızdır: %d."
+
+#: gdk-pixbuf/io-tiff.c:866
+msgid "TIFF bits-per-sample doesn’t contain a supported value."
+msgstr "TIFF-in nümunə başına bit dəyəri dəstəklənmir."
+
+#: gdk-pixbuf/io-tiff.c:947
 msgid "Failed to write TIFF data"
-msgstr "TIFF rəsmi açılması bacarılmadı"
+msgstr "TIFF verilənlərini yazmaq mümkün olmadı"
 
-#: gdk-pixbuf/io-tiff.c:813
-#, fuzzy
-msgid "Couldn't write to TIFF file"
-msgstr "Fayl adı dönüşdürülə bilmədi"
+#: gdk-pixbuf/io-tiff.c:965
+#, c-format
+msgid "TIFF x-dpi must be greater than zero; value “%s” is not allowed."
+msgstr "TIFF x-dpi dəyəri sıfırdan böyük olmalıdır; “%s” dəyərinə icazə verilmir."
 
-#: gdk-pixbuf/io-tiff.c:868
-msgid "The TIFF image format"
-msgstr "TIFF rəsm formatı"
+#: gdk-pixbuf/io-tiff.c:977
+#, c-format
+msgid "TIFF y-dpi must be greater than zero; value “%s” is not allowed."
+msgstr "TIFF y-dpi dəyəri sıfırdan böyük olmalıdır; “%s” dəyərinə icazə verilmir."
 
-#: gdk-pixbuf/io-wbmp.c:245
-msgid "Image has zero width"
-msgstr "Rəsmin genişliyi sıfırdır"
+#: gdk-pixbuf/io-tiff.c:1018
+msgid "Couldn’t write to TIFF file"
+msgstr "TIFF faylına yazmaq mümkün olmadı"
 
-#: gdk-pixbuf/io-wbmp.c:263
-msgid "Image has zero height"
-msgstr "Rəsmin hündürlüyü sıfırdır"
-
-#: gdk-pixbuf/io-wbmp.c:274
-msgid "Not enough memory to load image"
-msgstr "Rəsmin yüklənməsi üçün lazımi yaddaş yoxdur"
-
-#: gdk-pixbuf/io-wbmp.c:333
-msgid "Couldn't save the rest"
-msgstr "Geri qalan qeyd edilə bilmədi"
-
-#: gdk-pixbuf/io-wbmp.c:374
-msgid "The WBMP image format"
-msgstr "WBMP rəsm formatı"
-
-#: gdk-pixbuf/io-xbm.c:296
+#: gdk-pixbuf/io-xbm.c:320
 msgid "Invalid XBM file"
-msgstr "Hökmsüz XBM faylı"
+msgstr "Etibarsız XBM faylı"
 
-#: gdk-pixbuf/io-xbm.c:306
+#: gdk-pixbuf/io-xbm.c:331
 msgid "Insufficient memory to load XBM image file"
-msgstr "XBM faylını yükləmək üçün yaddaş çatmır"
+msgstr "XBM şəkil faylını yükləmək üçün yaddaş kifayət etmir"
 
-#: gdk-pixbuf/io-xbm.c:454
+#: gdk-pixbuf/io-xbm.c:482
 msgid "Failed to write to temporary file when loading XBM image"
-msgstr "XBM rəsmini açmaq üçün müvəqqəti fayl yazıla bilmədi"
+msgstr "XBM şəkli yüklənərkən müvəqqəti fayla yazmaq mümkün olmadı"
 
-#: gdk-pixbuf/io-xbm.c:493
-msgid "The XBM image format"
-msgstr "XBM rəsm formatı"
+#: gdk-pixbuf/io-xbm.c:521
+msgctxt "image format"
+msgid "XBM"
+msgstr "XBM"
 
-#: gdk-pixbuf/io-xpm.c:469
+#: gdk-pixbuf/io-xpm.c:472
 msgid "No XPM header found"
 msgstr "XPM başlığı tapılmadı"
 
-#: gdk-pixbuf/io-xpm.c:478
-#, fuzzy
+#: gdk-pixbuf/io-xpm.c:481 gdk-pixbuf/io-xpm.c:507
 msgid "Invalid XPM header"
-msgstr "Hökmsüz XBM faylı"
+msgstr "Etibarsız XPM başlığı"
 
-#: gdk-pixbuf/io-xpm.c:486
+#: gdk-pixbuf/io-xpm.c:489
 msgid "XPM file has image width <= 0"
-msgstr "XPM faylının eni <= 0-dır"
+msgstr "XPM faylında şəklin eni <= 0"
 
-#: gdk-pixbuf/io-xpm.c:494
+#: gdk-pixbuf/io-xpm.c:497
 msgid "XPM file has image height <= 0"
-msgstr "XPM faylının hündürlüyü <= 0-dır"
+msgstr "XPM faylında şəklin hündürlüyü <= 0"
 
-#: gdk-pixbuf/io-xpm.c:502
+#: gdk-pixbuf/io-xpm.c:514
 msgid "XPM has invalid number of chars per pixel"
-msgstr "XPM pətək başına səhv sayda xarakterə malikdir"
+msgstr "XPM-də piksel başına simvol sayı etibarsızdır"
 
-#: gdk-pixbuf/io-xpm.c:511
+#: gdk-pixbuf/io-xpm.c:523
 msgid "XPM file has invalid number of colors"
-msgstr "XPM faylı səhv rəng miqdarına malikdir"
+msgstr "XPM faylında rənglərin sayı etibarsızdır"
 
-#: gdk-pixbuf/io-xpm.c:523 gdk-pixbuf/io-xpm.c:532 gdk-pixbuf/io-xpm.c:584
-#, fuzzy
+#: gdk-pixbuf/io-xpm.c:535 gdk-pixbuf/io-xpm.c:544 gdk-pixbuf/io-xpm.c:593
 msgid "Cannot allocate memory for loading XPM image"
-msgstr "XBM faylını yükləmək üçün yaddaş ayrıla bilir"
+msgstr "XPM şəklini yükləmək üçün yaddaş ayırmaq olmur"
 
-#: gdk-pixbuf/io-xpm.c:546
-#, fuzzy
+#: gdk-pixbuf/io-xpm.c:558
 msgid "Cannot read XPM colormap"
-msgstr "XPM rəng xəritəsə oxuna bilmədi"
+msgstr "XPM rəng xəritəsini oxumaq olmur"
 
-#: gdk-pixbuf/io-xpm.c:778
+#: gdk-pixbuf/io-xpm.c:610
+msgid "Dimensions do not match data"
+msgstr "Ölçülər verilənlərə uyğun gəlmir"
+
+#: gdk-pixbuf/io-xpm.c:806
 msgid "Failed to write to temporary file when loading XPM image"
-msgstr "XBM rəsmini yükləmək üçün müvəqqəti fayl yazıla bilmədi"
+msgstr "XPM şəkli yüklənərkən müvəqqəti fayla yazmaq mümkün olmadı"
 
-#: gdk-pixbuf/io-xpm.c:817
-msgid "The XPM image format"
-msgstr "XPM rəsm formatı"
-
-#~ msgid "Couldn't allocate memory for paletted data"
-#~ msgstr "Palitra mə'lumatı üçün yaddaş ayrıla bilmədi"
+#: gdk-pixbuf/io-xpm.c:844
+msgctxt "image format"
+msgid "XPM"
+msgstr "XPM"
